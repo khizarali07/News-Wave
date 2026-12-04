@@ -15,12 +15,13 @@ News aggregator demo created during the Code With Harry course. The app shows ne
 
 ## Environment
 
-- If the project fetches live news from an API, add your API key in `.env.local` (do not commit `.env.local`).
+- Production site: [News-Wave on Vercel](https://news-wave-psi.vercel.app).
+- The app reads its News API key from `REACT_APP_api_key`. Set that variable in `.env.local` for local development or in Vercel for deployments; do not commit the key.
 
 Example `.env.local` (CRA):
 
 ```
-REACT_APP_NEWS_API_KEY=your_api_key_here
+REACT_APP_api_key=your_api_key_here
 ```
 
 ## Run locally
@@ -33,6 +34,6 @@ npm start
 ## Notes
 
 - Static content is available in `text.txt` and components live under `src/Component`.
-- To deploy, build and host the `build/` output on any static host.
+- The Vercel project is connected to this GitHub repository and deploys pushes to `main`.
 
 ---
