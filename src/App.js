@@ -5,7 +5,7 @@ import About from "./Component/Components JS/About";
 import Contact from "./Component/Components JS/contact";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import LoadingBar from 'react-top-loading-bar';
-import { Component, useState } from "react";
+import { Component } from "react";
 
 class App extends Component{
   state = {
